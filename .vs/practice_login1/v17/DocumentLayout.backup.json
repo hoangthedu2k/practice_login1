@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|solutionrelative:practice_login1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|solutionrelative:practice_login1.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.application\\commons\\messages\\user\\createuser\\createuser_req.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|solutionrelative:practice_login1.application\\commons\\messages\\user\\createuser\\createuser_req.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78C8B49-6E27-444A-BC4B-D33C0CA7A8B0}|practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.infrastructure\\dependenceinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78C8B49-6E27-444A-BC4B-D33C0CA7A8B0}|practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj|solutionrelative:practice_login1.infrastructure\\dependenceinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78C8B49-6E27-444A-BC4B-D33C0CA7A8B0}|practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78C8B49-6E27-444A-BC4B-D33C0CA7A8B0}|practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj|solutionrelative:practice_login1.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.application\\commons\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|solutionrelative:practice_login1.application\\commons\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.application\\dependenceinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|solutionrelative:practice_login1.application\\dependenceinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.application\\features\\users\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|solutionrelative:practice_login1.application\\features\\users\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.application\\commons\\messages\\user\\createuser\\createuser_res.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|solutionrelative:practice_login1.application\\commons\\messages\\user\\createuser\\createuser_res.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.application\\commons\\messages\\responsemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|solutionrelative:practice_login1.application\\commons\\messages\\responsemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528ECA76-895B-462C-96B9-6442C2BA3E78}|practice_login1.Domain\\practice_login1.Domain.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.domain\\practice_login1.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{528ECA76-895B-462C-96B9-6442C2BA3E78}|practice_login1.Domain\\practice_login1.Domain.csproj|solutionrelative:practice_login1.domain\\practice_login1.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.application\\practice_login1.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5079D006-F656-4561-8C0C-D79430ED711B}|practice_login1.Application\\practice_login1.Application.csproj|solutionrelative:practice_login1.application\\practice_login1.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.api\\practice_login1.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|solutionrelative:practice_login1.api\\practice_login1.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CAC1A42F-03C6-4BB7-933E-B44E92309ADE}|practice_login1.API\\practice_login1.API.csproj|solutionrelative:practice_login1.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78C8B49-6E27-444A-BC4B-D33C0CA7A8B0}|practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.infrastructure\\practice_login1.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B78C8B49-6E27-444A-BC4B-D33C0CA7A8B0}|practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj|solutionrelative:practice_login1.infrastructure\\practice_login1.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528ECA76-895B-462C-96B9-6442C2BA3E78}|practice_login1.Domain\\practice_login1.Domain.csproj|d:\\study\\angular-cert\\code\\practice_login_v1\\practice_login1.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528ECA76-895B-462C-96B9-6442C2BA3E78}|practice_login1.Domain\\practice_login1.Domain.csproj|solutionrelative:practice_login1.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependenceInjection.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\DependenceInjection.cs",
+              "RelativeDocumentMoniker": "practice_login1.Application\\DependenceInjection.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\DependenceInjection.cs",
+              "RelativeToolTip": "practice_login1.Application\\DependenceInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T22:56:12.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "practice_login1.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "RelativeToolTip": "practice_login1.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T22:54:49.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "practice_login1.Application",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\practice_login1.Application.csproj",
+              "RelativeDocumentMoniker": "practice_login1.Application\\practice_login1.Application.csproj",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\practice_login1.Application.csproj",
+              "RelativeToolTip": "practice_login1.Application\\practice_login1.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T22:46:25.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DependenceInjection.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Infrastructure\\DependenceInjection.cs",
+              "RelativeDocumentMoniker": "practice_login1.Infrastructure\\DependenceInjection.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Infrastructure\\DependenceInjection.cs",
+              "RelativeToolTip": "practice_login1.Infrastructure\\DependenceInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:21:30.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "practice_login1.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "practice_login1.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:14:32.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "practice_login1.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "practice_login1.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T23:44:36.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUser_req.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_req.cs",
+              "RelativeDocumentMoniker": "practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_req.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_req.cs",
+              "RelativeToolTip": "practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_req.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T23:20:24.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\Program.cs",
+              "RelativeDocumentMoniker": "practice_login1.API\\Program.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\Program.cs",
+              "RelativeToolTip": "practice_login1.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:23:59.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "practice_login1.Application\\Commons\\Interfaces\\IApplicationDbContext.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeToolTip": "practice_login1.Application\\Commons\\Interfaces\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T23:05:59.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResponseMessage.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Messages\\ResponseMessage.cs",
+              "RelativeDocumentMoniker": "practice_login1.Application\\Commons\\Messages\\ResponseMessage.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Messages\\ResponseMessage.cs",
+              "RelativeToolTip": "practice_login1.Application\\Commons\\Messages\\ResponseMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T23:14:59.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateUser_res.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_res.cs",
+              "RelativeDocumentMoniker": "practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_res.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_res.cs",
+              "RelativeToolTip": "practice_login1.Application\\Commons\\Messages\\User\\CreateUser\\CreateUser_res.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T23:20:45.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "practice_login1.API",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\practice_login1.API.csproj",
+              "RelativeDocumentMoniker": "practice_login1.API\\practice_login1.API.csproj",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\practice_login1.API.csproj",
+              "RelativeToolTip": "practice_login1.API\\practice_login1.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T22:46:06.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "practice_login1.Domain.csproj",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Domain\\practice_login1.Domain.csproj",
+              "RelativeDocumentMoniker": "practice_login1.Domain\\practice_login1.Domain.csproj",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Domain\\practice_login1.Domain.csproj",
+              "RelativeToolTip": "practice_login1.Domain\\practice_login1.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T16:10:58.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\appsettings.json",
+              "RelativeDocumentMoniker": "practice_login1.API\\appsettings.json",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.API\\appsettings.json",
+              "RelativeToolTip": "practice_login1.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T16:27:15.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "practice_login1.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj",
+              "RelativeToolTip": "practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T16:11:47.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "practice_login1.Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\practice_login1.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "practice_login1.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:12:10.232Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
