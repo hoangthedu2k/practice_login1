@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("practice_login1.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7dc0f12e9809d6ddef778d0d8d74a308255d6a5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6615f60277ad9461237e62f514fdaf44c484577a")]
 [assembly: System.Reflection.AssemblyProductAttribute("practice_login1.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("practice_login1.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Uls9mVBEBNU=",
+  "dgSpecHash": "fDuODvKrlcQ=",
   "success": true,
-  "projectFilePath": "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.API\\practice_login1.API.csproj",
+  "projectFilePath": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.API\\practice_login1.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\hoang\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\hoang\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

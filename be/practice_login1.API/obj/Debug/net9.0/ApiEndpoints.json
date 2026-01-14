@@ -1,5 +1,21 @@
 [
   {
+    "ContainingType": "practice_login1.API.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "practice_login1.Application.Commons.Messages.Auth.Login.Login_req",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "practice_login1.API.Controllers.UserController",
     "Method": "CreateUser",
     "RelativePath": "api/User/create",
@@ -17,7 +33,7 @@
   },
   {
     "ContainingType": "Program\u002B\u003C\u003Ec__DisplayClass0_0",
-    "Method": "\u003C\u003CMain\u003E$\u003Eb__0",
+    "Method": "\u003C\u003CMain\u003E$\u003Eb__2",
     "RelativePath": "weatherforecast",
     "HttpMethod": "GET",
     "IsController": false,

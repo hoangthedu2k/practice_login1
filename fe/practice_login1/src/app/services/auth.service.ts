@@ -2,6 +2,7 @@ import { HttpClient } from '@angular/common/http';
 import { Injectable, signal } from '@angular/core';
 import { Router } from '@angular/router';
 import { jwtDecode } from 'jwt-decode';
+import { Login_Req } from '../share/models/login-req.model';
 
 @Injectable({
   providedIn: 'root'
@@ -18,10 +19,10 @@ export class AuthService {
     }
 
   }
-  private apiUrl = 'http://localhost:3000/api/Auth';
+  private apiUrl = 'http://localhost:5145/api/Auth';
 
-  login(credentials: { username: string; password: string }) {
-    return this.http.post(`${this.apiUrl}/login`, credentials);
+  login(req: Login_Req) {
+    return this.http.post(`${this.apiUrl}/login`, req);
   }
   saveToken(token: string) {
     localStorage.setItem('token', token);

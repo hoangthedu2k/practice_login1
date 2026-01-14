@@ -1668,6 +1668,7 @@
           "MediatR": "14.0.0",
           "Microsoft.EntityFrameworkCore": "9.0.11",
           "Microsoft.Extensions.Configuration.Abstractions": "9.0.11",
+          "System.IdentityModel.Tokens.Jwt": "8.15.0",
           "practice_login1.Domain": "1.0.0"
         },
         "compile": {
@@ -4750,27 +4751,25 @@
   },
   "packageFolders": {
     "C:\\Users\\hoang\\.nuget\\packages\\": {},
-    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {},
-    "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder": {}
+    "C:\\Program Files\\DevExpress 22.2\\Components\\Offline Packages": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.API\\practice_login1.API.csproj",
+      "projectUniqueName": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.API\\practice_login1.API.csproj",
       "projectName": "practice_login1.API",
-      "projectPath": "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.API\\practice_login1.API.csproj",
+      "projectPath": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.API\\practice_login1.API.csproj",
       "packagesPath": "C:\\Users\\hoang\\.nuget\\packages\\",
-      "outputPath": "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.API\\obj\\",
+      "outputPath": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
-        "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
-        "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        "C:\\Program Files\\DevExpress 22.2\\Components\\Offline Packages",
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
         "C:\\Users\\hoang\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 22.2.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -4779,19 +4778,18 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\DevExpress 23.2\\Components\\System\\Components\\Packages": {},
-        "https://api.nuget.org/v3/index.json": {},
-        "https://nuget.devexpress.com/snsSI7fI1ptMYuH5PMmtZ386n8uqtmDHgyXqYsAZ9jGIw2RzQZ/api": {}
+        "C:\\Program Files\\DevExpress 22.2\\Components\\System\\Components\\Packages": {},
+        "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.Application\\practice_login1.Application.csproj": {
-              "projectPath": "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.Application\\practice_login1.Application.csproj"
+            "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.Application\\practice_login1.Application.csproj": {
+              "projectPath": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.Application\\practice_login1.Application.csproj"
             },
-            "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj": {
-              "projectPath": "D:\\study_tech\\angular\\practice_login1\\be\\practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj"
+            "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj": {
+              "projectPath": "D:\\Study\\Angular-cert\\Code\\practice_login_v1\\be\\practice_login1.Infrastructure\\practice_login1.Infrastructure.csproj"
             }
           }
         }
@@ -4806,7 +4804,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.100"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net9.0": {
@@ -4850,7 +4848,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
